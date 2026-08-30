@@ -10,7 +10,6 @@ import {
   Github,
   Linkedin,
   Mail,
-  MessageCircle,
   Menu,
   Rocket,
   ShoppingBag,
